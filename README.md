@@ -60,6 +60,6 @@ make
 Optional test script mode:
 
     ./main --script tests/case1_book_seats.txt
-
+```
 ## 6. Video Demonstration
 TBD
