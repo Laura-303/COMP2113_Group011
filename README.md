@@ -47,8 +47,15 @@ Part A provides a clean separation of concerns by encapsulating file I/O into st
 None.
 
 ## 5. Compilation and Execution
-    make
-    ./main
+
+### Prerequisites
+This project is designed to be compiled and run on the CS Academy Linux server (e.g., `academy11.cs.hku.hk`). It requires no external libraries or root installations, relying entirely on the standard C++11 library.
+
+### Step 1: Compilation
+Navigate to the root directory of the project and use the provided `Makefile` to compile the source code:
+
+```bash
+make
 
 Optional test script mode:
 
