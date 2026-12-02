@@ -55,3 +55,8 @@ To verify File I/O, we performed the following steps:
 
 *   **Status:** Pass
 
+## 4. Visual Proof of Execution
+
+Below is a screenshot of the automated test script (`case2_queue.txt`) running, demonstrating the FIFO queue in action:
+
+<img width="576" height="169" alt="visual_proof" src="https://github.com/user-attachments/assets/9c262849-f356-4016-995e-5646116d1877" />
