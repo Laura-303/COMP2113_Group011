@@ -9,7 +9,7 @@
 | Andy | 3036236136 | Cota2099 | Part A: `movies.txt` data management and seat grid initialization. |
 | Michael Li | 3036219657 | MiChAeLi3290 | Part B: `SeatGrid` Class and RAII / Rule of Five (Non-syllabus memory management). |
 | Louis | 3036570013 | LT0831 | Part C: Booking data model and `std::queue` logic review, `Learning_material.md` |
-| Micheal | [ID] | [username] | Documentation: Testing coordinator, AI Usage Log. |
+| Micheal | [ID] | XDXD5856 | Documentation: Testing coordinator, AI Usage Log. |
 
 ## 2. Application Description and Core Functionality
 Movie ticket booking system: browse movies and showtimes, view a dynamic
