@@ -54,12 +54,17 @@ This project is designed to be compiled and run on the CS Academy Linux server (
 ### Step 1: Compilation
 Navigate to the root directory of the project and use the provided `Makefile` to compile the source code:
 
-```bash
-make
+    make
 
-Optional test script mode:
+### Step 2: Execution (Interactive Mode)
+To start the application normally and view the text-based menu, run:
+
+    ./main
+
+### Step 3: Execution (Script Mode)
+To run the automated test cases (used for the Testing Report), pass the `--script` flag followed by the path to a test file:
 
     ./main --script tests/case1_book_seats.txt
-```
+    
 ## 6. Video Demonstration
 TBD
