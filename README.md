@@ -67,4 +67,4 @@ To run the automated test cases (used for the Testing Report), pass the `--scrip
     ./main --script tests/case1_book_seats.txt
     
 ## 6. Video Demonstration
-TBD
+https://youtu.be/s0t62XfY1Hk 
