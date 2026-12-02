@@ -4,7 +4,7 @@ This document records how AI tools supported the development of the Movie Ticket
 
 ## 1. AI Models and Tools Used
 
-- **DeepSeek / ChatGPT:** Used by the Integration Lead and other team members to discuss general design ideas, explain C++ programming concepts (such as the Rule of Five and `std::queue`), analyze compilation errors, and assist with Git merge conflicts. It was also used to generate file I/O boilerplate code and review the final architecture.
+- **ChatGPT:** Used by the Integration Lead and other team members to discuss general design ideas, explain C++ programming concepts (such as the Rule of Five and `std::queue`), analyze compilation errors, and assist with Git merge conflicts. It was also used to generate file I/O boilerplate code and review the final architecture.
 - **Translation Support:** AI tools were used to refine and translate some technical descriptions in the documentation to ensure clarity.
 
 ## 2. Prompt History and Workflow Integration
